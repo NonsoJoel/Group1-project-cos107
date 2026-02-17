@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Application</title>
+    <link rel="stylesheet" href="Css/stylesheet.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <link rel="manifest" href="favicon/site.webmanifest">
+</head>
+<body>
+    <div id="page1">
+        <header>
+        <h2>Quiz Application</h2>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="registration.html">Personal Details</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+
+        <img src="logo.jpg" alt="Quiz Logo" style="height: 1400px; width: 1600px;position: absolute; opacity: 0.1;top: -300px; left: -100px;">
+        <div class="container">
+            <h1>Welcome</h1>
+
+            <form style=" position: relative;z-index: 1;">
+                <h3>Enter Your Information</h3>
+
+                <label>Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+
+                <label>Age</label>
+                <input type="number" id="age" placeholder="Enter your age">
+
+                <label>LEVEL</label>
+                <input type="text" id="class" placeholder="Enter your class">
+            </form>
+            <button type="submit" id="page1button" class="btn-primary" style=" position: relative;z-index: 1;">
+            Start Quiz
+            </button>
+        </div>
+    </div>
+
+    <div id="page2" style="display: none;">
+        <header class="header2">
+        <h2>Quiz Application</h2>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="registration.html">Personal Details</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+        <img src="logo.jpg" alt="Quiz Logo" style="height: 1400px; width: 1600px;position: absolute; opacity: 0.1;top: -300px; left: -100px;">
+        <div class="container" >
+            <h1>Select a Category</h1>
+
+            <div class="categories">
+            <select class="categories" id="categories" style="position: relative; z-index: 1;">
+                <option>Geography & Earth</option>
+                <option>Space, Planets & Nature</option>
+                <option>Life, Biology & Philosophy</option>
+                <option>Technology & Software Engineering</option>
+            </select>
+            </div>
+
+            <button class="btn-random" id="page2button" style="position: relative; z-index: 1;">Finalize Selection</button>
+        </div>
+    </div>
+
+    <div id="page3" style="display: none;">
+        <header class="header2">
+        <h2>Quiz Application</h2>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="registration.html">Personal Details</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+        <img src="logo.jpg" alt="Quiz Logo" style="height: 1400px; width: 1600px;position: absolute; opacity: 0.1;top: -300px; left: -100px;">
+        <div class="container" >
+            <h1>Selected Information</h1>
+
+            <div>
+                <p id="pagename" style="font-size: 20px; font-weight: bold;">NAME: NULL</p>
+                <P id="pageage" style="font-size: 20px; font-weight: bold;">AGE: NULL</P>
+                <P id="pagelevel" style="font-size: 20px; font-weight: bold;">LEVEL: NULL</P>
+                <P id="pagecategory" style="font-size: 20px; font-weight: bold;">CATEGORY: NULL</P>
+                <P>Click the button to commence the Quiz</P>
+            </div>
+
+            <button class="btn-random" style="position: relative; z-index: 1; display: none;" id="cat1" ><a href="category1.html">BEGIN</a></button>
+            <button class="btn-random" style="position: relative; z-index: 1; display: none;" id="cat2"><a href="category2.html">BEGIN</a></button>
+            <button class="btn-random" style="position: relative; z-index: 1; display: none;" id="cat3"><a href="category3.html">BEGIN</a></button>
+            <button class="btn-random" style="position: relative; z-index: 1; display: none;" id="cat4"><a href="category4.html">BEGIN</a></button>
+        </div>
+    </div>
+
+
+    <script src="Javascript/java.js"></script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz application</title>
+    <link rel="stylesheet" href="Css/newcss.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <link rel="manifest" href="favicon/site.webmanifest">
+</head>
+
+<body>
+    
+    <div id="page3">
+        <img src="logo.jpg" alt="Quiz Logo" style="height: 1400px; width: 1600px;position: absolute; opacity: 0.1;top: -300px; left: -100px;">
+        <div class="app-container">
+            <header class="blue-header">
+                <h1>Quiz</h1>
+            </header>
+
+            <main class="quiz-content">
+                <div class="quiz-card">
+                    <h2 class="title" id="questionlogo">Question</h2>
+                    <p class="question" id="question">1.Which line divides the Earth into the Nothern and Southern Hemisphere?</p>
+
+                    <form id="quiz-form" class="options-list" style="z-index: 1;position: relative;">
+                        <label class="option-item">
+                            <input type="radio" name="choice" value="A">
+                            <div class="option-box" id="A">Prime Meridian</div>
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="choice" value="B">
+                            <div class="option-box" id="B">Tropic of cancer</div>
+                        </label>
+
+                        <label class="option-item">
+                            <input type="radio" name="choice" value="C">
+                            <div class="option-box" id="C">Equator</div>
+                        </label>
+
+                        <label class="option-item">
+                            <input type="radio" name="choice" value="D">
+                            <div class="option-box" id="D">Artic Circle</div>
+                        </label>
+
+                        <label class="option-item">
+                            <input type="radio" name="choice" value="E">
+                            <div class="option-box" id="E">International Date Line</div>
+                        </label>
+                    </form>
+                </div>
+
+                <button type="button" class="submit-btn" id="submitbutton" style="z-index: 1;position: relative;">Next</button>
+                <button type="button" class="submit-btn-submit" id="finalsubmitbutton" style="z-index: 1;position: relative;">Submit Quiz</button>
+            </main>
+        </div>
+    </div>
+
+
+
+    <div id="page4" style="display: none;">
+        <img src="logo.jpg" alt="Quiz Logo" style="height: 1400px; width: 1600px;position: absolute; opacity: 0.1;top: -300px; left: -100px;">
+        <div class="app-container">
+            <header class="blue-header">
+                <h1>Quiz Application</h1>
+            </header>
+            <main class="feedback-content">
+                <div class="feed-card">
+                    <h2 class="title">Feedback</h2>
+                    <div class="app-container">
+                        <div class="icon-circle">
+                            <span class="checkmark">✔</span>
+                        </div>
+                        <p class="status-text"></p>
+
+                        <p class="feedback-msg">Your Scores Has Been Captured</p>
+
+                        <div class="button-group">
+                            <button class="btn view-btn" id="viewcorrection" style="z-index: 1;position: relative;">View Corrections</button>
+                        </div>
+                    </div>
+            </main>
+        </div>
+    </div>
+
+
+
+    <div id="page5" style="display: none;">
+        <div class="heading">Quiz Application</div>
+        <div class="CORRECT"><p>Corrections</p></div>
+        <div style="background-color: blue; color: white; font-weight: bold; font-size: 20px;">
+            <h3 style="display: inline-block;">Score</h3>
+            <h3 id="makescores" style="display: inline-block;">0</h3>
+            <h3 style="display: inline-block;">/10</h3>
+        </div>
+        <div class="numbers">
+            <h3>Question 1:</h3>
+            <p id="q1">Which line divides the Earth into the northern and Southern Hemisphere?</p>   
+            <p class="boxes1" id="o1">NULL
+            </p> <br>
+            <p class="boxes2" id="a1">NULL
+            </p>
+            <p class="boxes3" id="check1">✔</p>
+            
+        </div>
+
+        <div class="numbers">
+            <h3>Question 2:</h3>
+            <p id="q2">Which line divides the Earth into the northern and Southern Hemisphere?</p>   
+            <p class="boxes1" id="o2">NULL
+            </p> <br>
+            <p class="boxes2" id="a2">NULL
+            </p>
+            <p class="boxes3" id="check2">✔</p>
+        </div>
+
+        <div class="numbers">
+            <h3>Question 3:</h3>
+            <p id="q3">Which line divides the Earth into the northern and Southern Hemisphere?</p>   
+            <p class="boxes1" id="o3">NULL
+            </p> <br>
+            <p class="boxes2" id="a3">NULL
+            </p>
+            <p class="boxes3" id="check3">✔</p>
+        </div>
+
+        <div class="numbers">
+            <h3>Question 4:</h3>
+            <p id="q4">Which line divides the Earth into the northern and Southern Hemisphere?</p>   
+            <p class="boxes1" id="o4">NULL
+            </p> <br>
+            <p class="boxes2" id="a4">NULL
+            </p>
+            <p class="boxes3" id="check4">✔</p>
+        </div>
+
+        <div class="numbers">
+            <h3>Question 5:</h3>
+            <p id="q5">Which line divides the Earth into the northern and Southern Hemisphere?</p>   
+            <p class="boxes1" id="o5">NULL
+            </p> <br>
+            <p class="boxes2" id="a5">NULL
+            </p>
+            <p class="boxes3" id="check5">✔</p>
+        </div>
+
+        <div class="numbers">
+            <h3>Question 6:</h3>
+            <p id="q6">Which line divides the Earth into the northern and Southern Hemisphere?</p>   
+            <p class="boxes1" id="o6">NULL
+            </p> <br>
+            <p class="boxes2" id="a6">NULL
+            </p>
+            <p class="boxes3" id="check6">✔</p>
+        </div>
+
+        <div class="numbers">
+            <h3>Question 7:</h3>
+            <p id="q7">Which line divides the Earth into the northern and Southern Hemisphere?</p>   
+            <p class="boxes1" id="o7">NULL
+            </p> <br>
+            <p class="boxes2" id="a7">NULL
+            </p>
+            <p class="boxes3" id="check7">✔</p>
+        </div>
+
+        <div class="numbers">
+            <h3>Question 8:</h3>
+            <p id="q8">Which line divides the Earth into the northern and Southern Hemisphere?</p>   
+            <p class="boxes1" id="o8">NULL
+            </p> <br>
+            <p class="boxes2" id="a8">NULL
+            </p>
+            <p class="boxes3" id="check8">✔</p>
+        </div>
+
+        <div class="numbers">
+            <h3>Question 9:</h3>
+            <p id="q9">Which line divides the Earth into the northern and Southern Hemisphere?</p>   
+            <p class="boxes1" id="o9">NULL
+            </p> <br>
+            <p class="boxes2" id="a9">NULL
+            </p>
+            <p class="boxes3" id="check9">✔</p>
+        </div>
+
+        <div class="numbers">
+            <h3>Question 10:</h3>
+            <p id="q10">Which line divides the Earth into the northern and Southern Hemisphere?</p>   
+            <p class="boxes1" id="o10">NULL
+            </p> <br>
+            <p class="boxes2" id="a10">NULL
+            </p>
+            <p class="boxes3" id="check10">✔</p>
+        </div>
+
+        <br>
+        <br>
+        <button class="homebutton"><a href="index.html">Home</a></button>
+    </div>
+
+    <script src="Javascript/java2.js"></script>
+
+</html>
